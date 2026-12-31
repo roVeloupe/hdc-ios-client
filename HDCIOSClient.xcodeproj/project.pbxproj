@@ -1,0 +1,220 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A10000010000000000000001 /* HDCIOSClientApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000010000000000000001 /* HDCIOSClientApp.swift */; };
+		A10000020000000000000001 /* HDCProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000020000000000000001 /* HDCProtocol.swift */; };
+		A10000030000000000000001 /* HDCAuth.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000030000000000000001 /* HDCAuth.swift */; };
+		A10000040000000000000001 /* HDCTransport.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000040000000000000001 /* HDCTransport.swift */; };
+		A10000050000000000000001 /* HDCSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000050000000000000001 /* HDCSession.swift */; };
+		A10000060000000000000001 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000060000000000000001 /* ContentView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		A20000010000000000000001 /* HDCIOSClientApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HDCIOSClientApp.swift; sourceTree = "<group>"; };
+		A20000020000000000000001 /* HDCProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HDCProtocol.swift; sourceTree = "<group>"; };
+		A20000030000000000000001 /* HDCAuth.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HDCAuth.swift; sourceTree = "<group>"; };
+		A20000040000000000000001 /* HDCTransport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HDCTransport.swift; sourceTree = "<group>"; };
+		A20000050000000000000001 /* HDCSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HDCSession.swift; sourceTree = "<group>"; };
+		A20000060000000000000001 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		A20000070000000000000001 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		A20000080000000000000001 /* HDCIOSClient.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = HDCIOSClient.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A30000010000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A40000010000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				A40000030000000000000001 /* HDCIOSClient */,
+			);
+			sourceTree = "<group>";
+		};
+		A40000020000000000000001 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A20000080000000000000001 /* HDCIOSClient.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		A40000030000000000000001 /* HDCIOSClient */ = {
+			isa = PBXGroup;
+			children = (
+				A20000010000000000000001 /* HDCIOSClientApp.swift */,
+				A20000020000000000000001 /* HDCProtocol.swift */,
+				A20000030000000000000001 /* HDCAuth.swift */,
+				A20000040000000000000001 /* HDCTransport.swift */,
+				A20000050000000000000001 /* HDCSession.swift */,
+				A20000060000000000000001 /* ContentView.swift */,
+				A20000070000000000000001 /* Info.plist */,
+			);
+			path = HDCIOSClient;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A50000010000000000000001 /* HDCIOSClient */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A60000020000000000000001 /* Build configuration list for PBXNativeTarget "HDCIOSClient" */;
+			buildPhases = (
+				A30000020000000000000001 /* Sources */,
+				A30000010000000000000001 /* Frameworks */,
+				A30000030000000000000001 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = HDCIOSClient;
+			productName = HDCIOSClient;
+			productReference = A20000080000000000000001 /* HDCIOSClient.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A70000010000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					A50000010000000000000001 = { CreatedOnToolsVersion = 15.0; };
+				};
+			};
+			buildConfigurationList = A60000010000000000000001 /* Build configuration list for PBXProject "HDCIOSClient" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = A40000010000000000000001;
+			productRefGroup = A40000020000000000000001 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A50000010000000000000001 /* HDCIOSClient */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A30000030000000000000001 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A30000020000000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000010000000000000001 /* HDCIOSClientApp.swift in Sources */,
+				A10000020000000000000001 /* HDCProtocol.swift in Sources */,
+				A10000030000000000000001 /* HDCAuth.swift in Sources */,
+				A10000040000000000000001 /* HDCTransport.swift in Sources */,
+				A10000050000000000000001 /* HDCSession.swift in Sources */,
+				A10000060000000000000001 /* ContentView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		A80000010000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_IDENTITY = "";
+				CODE_SIGNING_REQUIRED = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.hdc-ios-client;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		A80000020000000000000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_IDENTITY = "";
+				CODE_SIGNING_REQUIRED = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.hdc-ios-client;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A60000010000000000000001 /* Build configuration list for PBXProject "HDCIOSClient" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A80000010000000000000001 /* Debug */,
+				A80000020000000000000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A60000020000000000000001 /* Build configuration list for PBXNativeTarget "HDCIOSClient" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A80000030000000000000001 /* Debug */,
+				A80000040000000000000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A80000030000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ARCHS = arm64;
+				ASSETCATALOG_COMPILER_APPICON_NAME = "";
+				INFOPLIST_FILE = HDCIOSClient/Info.plist;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.hdc-ios-client;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		A80000040000000000000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ARCHS = arm64;
+				ASSETCATALOG_COMPILER_APPICON_NAME = "";
+				INFOPLIST_FILE = HDCIOSClient/Info.plist;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.hdc-ios-client;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A70000010000000000000001 /* Project object */;
+}
