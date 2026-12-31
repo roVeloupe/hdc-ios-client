@@ -1,0 +1,35 @@
+name: Build unsigned IPA
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+jobs:
+  build:
+    runs-on: macos-14
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build unsigned archive
+        run: |
+          set -euo pipefail
+          xcodebuild \
+            -project HDCIOSClient.xcodeproj \
+            -scheme HDCIOSClient \
+            -configuration Release \
+            -sdk iphoneos \
+            -destination 'generic/platform=iOS' \
+            -archivePath "$RUNNER_TEMP/HDCIOSClient.xcarchive" \
+            CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO \
+            archive
+      - name: Package unsigned IPA
+        run: |
+          set -euo pipefail
+          mkdir -p build/Payload
+          cp -R "$RUNNER_TEMP/HDCIOSClient.xcarchive/Products/Applications/HDCIOSClient.app" build/Payload/
+          (cd build && ditto -c -k --sequesterRsrc --keepParent Payload HDCIOSClient-unsigned.ipa)
+      - uses: actions/upload-artifact@v4
+        with:
+          name: HDCIOSClient-unsigned-ipa
+          path: build/HDCIOSClient-unsigned.ipa
+
